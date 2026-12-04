@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Guía compartida: ai-de-harness
+
+Usa la revisión de [`.harness-lock.json`](.harness-lock.json). En Codex Cloud, antes de editar, sigue la [comprobación explícita de arranque](https://github.com/sergioSN/opencode-harness/blob/d496bb738c588225f47d0b56a5c4cfdc1d16feb1/docs/codex-cloud.md#inicio-explícito-de-cada-tarea-en-codex-cloud): verifica el pin y lee la guía compartida, este `AGENTS.md` y la skill `ship-change` cuando se aplique. Las reglas y skills propias del proyecto siguen vigentes.
+
 Instrucciones para agentes de IA que trabajan en este proyecto.
 
 ## Estructura del proyecto
